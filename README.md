@@ -1,4 +1,4 @@
-<picture>
+﻿<picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg" />
   <img alt="Mahmoud Elsawy — Full-Stack Web Developer" src="./assets/hero-dark.svg" width="100%" />
@@ -6,7 +6,6 @@
 
 <p align="center">
   <samp>
-    <a href="https://mahmoudelsawy0357.github.io/">portfolio</a> &nbsp;·&nbsp;
     <a href="https://neop.sa/ar">neop.sa</a> &nbsp;·&nbsp;
     <a href="https://github.com/MahmoudELsawy0357/chatsync">chatsync (open-source)</a> &nbsp;·&nbsp;
     <a href="https://www.linkedin.com/in/mahmoud-elsawy-233a45319/">linkedin</a> &nbsp;·&nbsp;
