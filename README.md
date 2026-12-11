@@ -6,11 +6,11 @@
 
 <p align="center">
   <samp>
+    <a href="https://sawy.tech"><strong>sawy.tech</strong></a> &nbsp;·&nbsp;
     <a href="https://neop.sa/ar">neop.sa</a> &nbsp;·&nbsp;
     <a href="https://github.com/MahmoudELsawy0357/chatsync">chatsync (open-source)</a> &nbsp;·&nbsp;
-    <a href="https://www.linkedin.com/in/mahmoud-elsawy-233a45319/">linkedin</a> &nbsp;·&nbsp;
-    <a href="mailto:mahmoudahmed1041@gmail.com">mahmoudahmed1041@gmail.com</a> &nbsp;·&nbsp;
-    <a href="mailto:mahmoud@neop.sa">mahmoud@neop.sa</a>
+    <a href="https://www.linkedin.com/in/mahmoud-elsawy-dev/">linkedin</a> &nbsp;·&nbsp;
+    <a href="mailto:ssawy.work@gmail.com">ssawy.work@gmail.com</a>
   </samp>
 </p>
 
